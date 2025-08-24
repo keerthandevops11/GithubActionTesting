@@ -1,0 +1,87 @@
+.arrow {
+    font-size: 28px;
+    color: #6a11cb;
+    font-weight: bold;
+    margin: 0 6px;
+    text-shadow: 1px 1px 4px #232526;
+    vertical-align: middle;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #232526 0%, #6a11cb 60%, #2575fc 100%);
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    text-align: center;
+}
+.pipeline-box {
+    background: linear-gradient(135deg, #e0c3fc 0%, #232526 100%);
+        border-radius: 18px;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+        padding: 40px 32px;
+        margin: 32px auto;
+        max-width: 1100px;
+        min-width: 400px;
+        overflow-x: auto;
+        white-space: nowrap;
+}
+.pipeline {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    margin: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+.stage {
+    background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 10px;
+    margin: 0 4px 0 0;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 0 2px 8px rgba(106,17,203,0.12);
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    min-width: 80px;
+    max-width: 120px;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #232526;
+}
+.stage:hover {
+    background: linear-gradient(135deg, #232526 0%, #6a11cb 100%);
+    transform: scale(1.08);
+    box-shadow: 0 4px 16px rgba(106,17,203,0.15);
+    border-color: #6a11cb;
+}
+.explanation {
+    margin-top: 28px;
+    font-size: 18px;
+    color: #232526;
+    min-height: 48px;
+        min-width: 110px;
+        max-width: 160px;
+        flex: 0 0 auto;
+        padding: 18px 24px;
+        font-size: 18px;
+        margin: 0 10px 0 0;
+    box-shadow: 0 2px 8px rgba(106,17,203,0.08);
+    border: 2px solid #6a11cb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 0.5px;
+    transition: box-shadow 0.2s;
+}
